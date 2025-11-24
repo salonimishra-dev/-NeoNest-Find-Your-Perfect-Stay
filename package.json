@@ -1,0 +1,20 @@
+{
+  "name": "neonest",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Saloni Mishra",
+  "license": "ISC",
+  "description": "NeoNest is your smart stay-finding companion. Discover beautiful rooms, homestays, and hotels across top destinations — all with clean details, real photos, and a smooth booking experience. Whether you're planning a quick getaway or a long vacation, NeoNest helps you find a stay that feels just right",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "ejs": "^3.1.10",
+    "ejs-mate": "^4.0.0",
+    "express": "^5.1.0",
+    "method-override": "^3.0.0",
+    "mongodb": "^7.0.0",
+    "mongoose": "^9.0.0"
+  }
+}

@@ -1,0 +1,175 @@
+/* -----GLOBAL--------------------- */
+body {
+  font-family: "Poppins", "Inter", sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f5f5f5; 
+  color: #1b3a57; 
+}
+
+/* -------------NAVBAR ------- */
+
+.navbar-custom {
+  background-color: #ffffff;
+  padding: 0.8rem 1.2rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+/* Brand */
+.navbar-brand {
+  color: #1b3a57 !important;
+  font-size: 1.45rem;
+  font-weight: 600;
+}
+
+.navbar-brand i {
+  color: #c9a86a;
+}
+
+/* Navbar Links */
+.nav-link {
+  color: #1b3a57 !important;
+  font-weight: 500;
+  margin-left: 0.7rem;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #c9a86a !important; 
+}
+
+
+.navbar-toggler-icon {
+  filter: brightness(0) grayscale(1);
+}
+
+/* -------------INDEX --- */
+
+.page-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #1b3a57;
+}
+
+.listing-card {
+  background-color: #ffffff;
+  border-radius: 1rem;
+  overflow: hidden;
+  transition: 0.25s ease;
+  box-shadow: 0 4px 15px rgba(27, 58, 87, 0.1);
+}
+
+.listing-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(27, 58, 87, 0.18);
+}
+
+
+.listing-img {
+  height: 16rem;
+  object-fit: cover;
+}
+
+/* --------- NEW + EDIT FORMS------------ */
+
+.neo-form {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 1.4rem !important;
+  box-shadow: 0 4px 18px rgba(27, 58, 87, 0.12);
+}
+
+.form-label {
+  color: #1b3a57;
+}
+
+.neo-btn {
+  background-color: #1b3a57;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  padding: 0.6rem 0;
+}
+
+.neo-btn:hover {
+  background-color: #142a40; 
+}
+
+/* -------SHOW PAGE-------- */
+
+.show-card {
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 5px 22px rgba(27, 58, 87, 0.15);
+}
+
+.show-image {
+  height: 18rem;
+  object-fit: cover;
+}
+
+
+.btn-primary {
+  background-color: #1b3a57;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #142a40;
+}
+
+.btn-danger {
+  background-color: #c94545;
+}
+
+.btn-danger:hover {
+  background-color: #a83a3a;
+}
+
+/* --------  FOOTER ------------ */
+
+footer {
+  background: #0f1e2c; 
+  color: #c9a86a;
+  padding: 25px 0;
+}
+
+.f-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+  color: #c9a86a;
+}
+
+.f-info-socials i {
+  font-size: 22px;
+  margin-right: 12px;
+  cursor: pointer;
+  color: #c9a86a;
+}
+
+.f-info-socials i:hover {
+  color: white;
+  transform: scale(1.2);
+}
+
+.f-info-brand {
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.f-info-links a {
+  margin-left: 15px;
+  color: #c9a86a;
+  text-decoration: none;
+}
+
+.f-info-links a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
